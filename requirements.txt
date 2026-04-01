@@ -1,0 +1,10 @@
+torch
+torchvision
+fastapi
+uvicorn
+pillow
+langgraph
+python-multipart
+openai
+matplotlib
+python-dotenv
